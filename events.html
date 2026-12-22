@@ -45,7 +45,7 @@
       font-size:16px;
       color:#5f675d;
       line-height:1.5;
-      margin-bottom:26px;
+      margin-bottom:18px;
     }
 
     .section-label{
@@ -53,29 +53,35 @@
       letter-spacing:1px;
       font-weight:bold;
       color:#8fa187;
-      margin-top:24px;
-      margin-bottom:8px;
+      margin-top:18px;
+      margin-bottom:6px;
     }
 
     .event-title{
       font-size:26px;
       font-weight:bold;
-      margin-bottom:12px;
+      margin-bottom:8px;
     }
 
     .subtitle{
       color:#5f675d;
       line-height:1.5;
-      margin-bottom:18px;
+      margin-bottom:12px;
     }
 
     .description{
       font-size:15px;
-      line-height:1.65;
+      line-height:1.5;
       color:#5f675d;
-      margin-top:20px;
-      margin-bottom:26px;
+      margin-top:10px;
+      margin-bottom:18px;
     }
+
+    .description p{ margin:0 0 10px; }
+    .description p:last-child{ margin-bottom:0; }
+    .event-meta{ margin:12px 0; line-height:1.65; }
+    .pricing{ margin:10px 0; line-height:1.55; }
+    .pricing div + div{ margin-top:4px; }
 
     .button{
       display:block;
@@ -144,24 +150,24 @@
 
       <div class="subtitle">
         Водена медитация и звукова баня с гонг<br>
-        Пространството между онова, което оставяме,<br>
-        и онова, което предстои.
+        Пространството между онова, което оставяме, и онова, което предстои.
       </div>
 
       <div class="description">
-        Едно 60-минутно преживяване с водена медитация
-        и дълбоките звуци на гонга.<br><br>
+        <p>Едно 60-минутно преживяване с водена медитация и дълбоките звуци на гонга.</p>
 
-        📅 <strong>23 януари 2027 г. (събота)</strong><br>
-        🕝 <strong>14:30–15:30 ч.</strong><br>
-        📍 <strong>Flow · Soul Space, Варна</strong><br>
-        ул. „Кавала“ 28<br><br>
+        <div class="event-meta">
+          📅 <strong>23 януари 2027 г. (събота)</strong><br>
+          🕝 <strong>14:30–15:30 ч.</strong><br>
+          📍 <strong>Flow · Soul Space, Варна</strong> · ул. „Кавала“ 28
+        </div>
 
-        🤍 <strong>15 €</strong> – ранно записване и заплащане до 11 януари включително<br>
-        🤍 <strong>20 €</strong> – редовна цена от 12 януари<br><br>
+        <div class="pricing">
+          <div><strong>15 €</strong> – ранно записване и заплащане до 11 януари включително</div>
+          <div><strong>20 €</strong> – редовна цена от 12 януари</div>
+        </div>
 
-        Местата са ограничени.<br>
-        Участието се потвърждава след получаване на плащането.
+        <p>Местата са ограничени. Участието се потвърждава след получаване на плащането.</p>
       </div>
 
       <a class="button"
